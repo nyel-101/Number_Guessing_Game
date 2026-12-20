@@ -6,6 +6,7 @@ A project repository for Number_Guessing_Game.
 
 - `LICENSE`
 - `Number_Guessing_Game/`
+- `README.md`
 - `furry/`
 - `fury/`
 
